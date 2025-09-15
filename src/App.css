@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for enhanced UI */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+canvas {
+  max-height: 400px !important;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom hover effects for tables */
+tr:hover {
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Ensure charts and footer are responsive */
+@media (max-width: 640px) {
+  canvas {
+    height: 250px !important;
+  }
+
+  /* Adjust table borders for smaller screens */
+  .border-r {
+    border-right: none !important;
+  }
+
+  /* Adjust footer text size */
+  footer h2 {
+    font-size: 1.5rem !important;
+  }
+
+  footer p {
+    font-size: 0.875rem !important;
+  }
+}
