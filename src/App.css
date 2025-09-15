@@ -48,8 +48,8 @@ tr:hover {
     min-height: 200px;
   }
   canvas {
-    height: 200px !important;
-    max-height: 200px !important;
+    height: 400px !important;
+    max-height: 400px !important;
   }
   .p-6 {
     padding: 1rem !important;
@@ -68,10 +68,10 @@ tr:hover {
 /* Medium devices (641–767px) */
 @media (min-width: 641px) and (max-width: 767px) {
   .chart-container {
-    min-height: 250px;
+    min-height: 350px;
   }
   canvas {
-    height: 250px !important;
+    height: 350px !important;
   }
 }
 
